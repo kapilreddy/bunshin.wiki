@@ -1,5 +1,3 @@
-#Architecture
-
 ![Architecture](https://rawgithub.com/kapilreddy/bunshin/gh-pages/images/arch.svg "Bunshin Architecture")
 
 App servers use bunshin to request cache data from redis servers listed. A server with REST API can be easily written that can be consumed by APP servers.
