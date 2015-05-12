@@ -52,8 +52,7 @@ A LWW (Last writer wins) register is used to store data. Monotonically increasin
 - Fetch ids from all the servers
 - Select one of the servers with latest id
 - Read data from the key and one of the selected servers
-Async
-- Repair data on all the servers without latest id using data read in last step
+- *Async* - Repair data on all the servers without latest id using data read in last step
 
 ###Version 4 (Consistent hashing, G-SET CRDT, repair on read)
 For concurrent writes to the same key data can be destroyed non-deterministically. To avoid this use G-SET CRDT. Now each write stored and while serving latest id is served.
@@ -67,8 +66,7 @@ For concurrent writes to the same key data can be destroyed non-deterministicall
 - Fetch ids from all the servers
 - Select one of the servers with latest id
 - Read data from the key and one of the selected servers
-Async
-- Repair data on all the servers without latest id using data read in last step
+- *Async* - Repair data on all the servers without latest id using data read in last step
 
 ###Version 5 (Consistent hashing, G-SET CRDT, repair on read)
 While G-SET avoids loosing data non-deterministcally. Now there is explosion of ids for each key. On write older ids than current id are cleaned.
@@ -82,5 +80,4 @@ While G-SET avoids loosing data non-deterministcally. Now there is explosion of 
 - Fetch ids from all the servers
 - Select one of the servers with latest id
 - Read data from the key and one of the selected servers
-Async
-- Repair data on all the servers without latest id using data read in last step
+- *Async* - Repair data on all the servers without latest id using data read in last step
